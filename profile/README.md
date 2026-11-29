@@ -28,7 +28,7 @@ All of the following are live on the Apify Store.
 ## Store and docs
 
 - [apify.com/xsi](https://apify.com/xsi)
-- [Documentation](https://bilal10b.github.io/xsi-agent-tools/)
+- [Documentation](https://tools.xsi-ai.com/)
 
 ## Contact
 
