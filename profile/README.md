@@ -12,12 +12,8 @@ All of the following are live on the Apify Store.
 
 - [Google Ads Transparency Center Scraper & API](https://apify.com/xsi/google-ads-transparency) — ads and ad copy from Google’s Ads Transparency Center
 - [Google Ads Checker](https://apify.com/xsi/ad-signals-clay) — whether a company is running Google Ads, one domain at a time
-- [AI Visibility Tracker](https://apify.com/xsi/ai-visibility-tracker) — whether ChatGPT, Perplexity, Gemini or Claude mention, rank and cite a brand
+- [AI Visibility Tracker](https://apify.com/xsi/ai-visibility-tracker) — whether ChatGPT mentions, ranks and cites a brand
 - [AI Agent Readiness Audit](https://apify.com/xsi/agent-readiness-audit) — whether AI crawlers and agents can read a website
-
-### Web and documents
-
-- [Website Screenshot API](https://apify.com/xsi/website-screenshot-api) — full-page screenshots as PNG, JPEG, WebP, AVIF or PDF
 
 ## Store and docs
 
