@@ -18,12 +18,6 @@ All of the following are live on the Apify Store.
 ### Web and documents
 
 - [Website Screenshot API](https://apify.com/xsi/website-screenshot-api) — full-page screenshots as PNG, JPEG, WebP, AVIF or PDF
-- [Sitemap URL Extractor](https://apify.com/xsi/sitemap-url-extractor) — every URL in a site’s sitemaps
-- [Tech Stack Detector](https://apify.com/xsi/tech-stack-detector) — technologies used on a website
-- [Website Brand Kit](https://apify.com/xsi/website-brand-kit) — logo, colors, fonts and social links from a website
-- [Domain Availability Checker](https://apify.com/xsi/domain-rdap-checker) — availability and expiry from official registry RDAP
-- [RSS Feed Reader](https://apify.com/xsi/rss-feed-reader) — RSS, Atom and JSON feeds, returning only new items
-- [PDF to Markdown](https://apify.com/xsi/pdf-to-markdown) — PDFs to Markdown for LLMs and RAG
 
 ## Store and docs
 
