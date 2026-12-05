@@ -1,25 +1,28 @@
-# XSI
+# XSI-Ai
 
-Pay-per-result data tools for AI agents, published as [Actors on the Apify Store](https://apify.com/xsi).
+Structured data from public and official sources, for AI agents and growth teams. You pay only for results.
 
-xsi tools use public or official data sources and charge per result.
+Our Actors run on Apify: https://apify.com/xsi
 
-## Actors
+## Ads and AI visibility
 
-All of the following are live on the Apify Store.
+| Actor | What it does | Price | Code |
+|---|---|---|---|
+| [Check If a Domain Is Running Google Ads (Clay)](https://apify.com/xsi/ad-signals-clay) | Check if a list of domains is running Google Ads, one row per domain, for Clay or Sheets. | from $3 per 1,000 domains | - |
+| [Know If ChatGPT Cites Your Brand This Week](https://apify.com/xsi/ai-visibility-tracker) | See whether ChatGPT mentions or cites your brand when it answers your buyers' questions. | from $8 per 1,000 checks plus model usage | - |
+| [Google Ads Transparency Center API & Scraper](https://apify.com/xsi/google-ads-transparency) | Get a competitor's Google ads as JSON from the Google Ads Transparency Center. | from $1 per 1,000 ads | [repo](https://github.com/xsi-hq/google-ads-transparency-mcp) |
 
-### Advertising and visibility
+## Website intelligence
 
-- [Google Ads Transparency Center Scraper & API](https://apify.com/xsi/google-ads-transparency) — ads and ad copy from Google’s Ads Transparency Center
-- [Google Ads Checker](https://apify.com/xsi/ad-signals-clay) — whether a company is running Google Ads, one domain at a time
-- [AI Visibility Tracker](https://apify.com/xsi/ai-visibility-tracker) — whether ChatGPT mentions, ranks and cites a brand
-- [AI Agent Readiness Audit](https://apify.com/xsi/agent-readiness-audit) — whether AI crawlers and agents can read a website
-
-## Store and docs
-
-- [apify.com/xsi](https://apify.com/xsi)
-- [Documentation](https://tools.xsi-ai.com/)
+| Actor | What it does | Price | Code |
+|---|---|---|---|
+| [AI Agent & AI Search Readiness Audit: llms.txt, Schema](https://apify.com/xsi/agent-readiness-audit) | Check whether AI search crawlers and agents can read your site, with a 0-100 score. | from $4 per 1,000 sites | - |
 
 ## Contact
 
-[contact@xsi-ai.com](mailto:contact@xsi-ai.com)
+- Website: https://tools.xsi-ai.com/
+- Email: contact@xsi-ai.com
+
+_Generated from catalog.yaml. Do not edit by hand._
+
+Updated: 2026-12-05
