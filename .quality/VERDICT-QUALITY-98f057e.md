@@ -20,7 +20,7 @@ Revue : Quality, 05/12/2026 vers 09:16 (Europe/Brussels). Preuves brutes : preuv
 4. Prix : chaque `prix_depart` du catalogue est repris tel quel dans le README. Tarif Free de l'événement primaire Store × 1 000 : $3, $8, $1, $4 — conforme (35, 03). Les descriptions Store (API ou page HTML) portent ces montants Free (variante GATC : « From $1 / 1,000 ads »). OK
 5. Liens (7 URL) : tous HTTP 200, 0 redirection (31). Lien Code unique vers `https://github.com/xsi-hq/google-ads-transparency-mcp`, dépôt public réel, `visibility=public` (09, 11). `ad-signals-clay`, `ai-visibility-tracker`, `agent-readiness-audit` : pas de lien Code ; les dépôts `xsi-hq/<nom_technique>` (et `xsi-hq/google-ads-transparency`) répondent 404 (09). Les dépôts publics non-Actor (`.github`, `xsi-agent-tools`) et les dépôts privés ne sont pas cités (10). OK
 6. `github_url` du catalogue (box seulement) : sha256 `c6d45f994b1115f71819031f942b9f13409037c0cee1e31cce1454c42d6e7fd4` (conforme, 01). Champ ajouté uniquement sur les 4 Actors publics ; `liens.github` identique (vide / URL GATC) ; marque et autres champs inchangés par rapport à `catalog.avant-github-url-2026-12-05.yaml` (20). OK
-7. 0 adresse privée, 0 e-mail perso (seul `contact@xsi-ai.com`), 0 « Bilal10B », 0 image/logo, 0 token (32). Chiffres du README (tarifs Free, score 0-100) retrouvés sur les fiches Store (34, 03). OK
+7. 0 adresse privée, 0 e-mail perso (seul `contact@xsi-ai.com`), 0 « compte personnel (retiré) », 0 image/logo, 0 token (32). Chiffres du README (tarifs Free, score 0-100) retrouvés sur les fiches Store (34, 03). OK
 8. Rendu Markdown GFM (API GitHub) : 1 `h1` « XSI-Ai », 3 `h2`, 2 tables (6 lignes), 8 liens, 0 `img`, 0 `href` vide ; e-mail autolié en `mailto:` (33). OK
 9. `XSI_LIVE=1 pytest scripts/tests/test_vitrines.py` : 33 passed en 3,80 s (13). `claim_guard` sur les 3 vitrines générées : 0 violation ; idem sur le README commité (14). OK
 10. Preuves d'Opérations `preuves/SHA256SUMS.txt` : sha256 `33ceb7f11b389b84f77c85cfaba0e72f6598b37bb657a761bd31fabd2a6585a9` (conforme). `sha256sum -c` depuis `preuves/` : 24/24 OK (03).
@@ -36,3 +36,6 @@ Le badge prix de la fiche Store affiche le palier volume le plus bas (ex. « fro
 
 ## Portée du verdict
 PASS, 90/90, valable uniquement pour le commit `98f057e2189091ba7073de7182334841a065fea6`. Ce verdict n'autorise ni merge ni publication. Toute modification de `profile/README.md` ou du catalogue invalide ce PASS.
+
+
+Annotation Quality, 05/12/2026 (Europe/Brussels). Empreinte d'origine du fichier (sha256) : `f215f77d02f5149e65b70b97beed9e382fa51baadb0ca8a066d79c65019fbc6e`. Motif : décision Opérations 05/12, compte personnel retiré. Jugement inchangé.
