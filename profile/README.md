@@ -1,8 +1,10 @@
 # XSI-Ai
 
+**Public competitor ad data for agencies, developers and AI agents.** Flagship: [Google Ads Transparency](https://xsi-ai.com/tools/google-ads-transparency.html) — real, dated examples for [Nike](https://xsi-ai.com/advertisers/nike) and [Adidas](https://xsi-ai.com/advertisers/adidas).
+
 XSI-AI publishes pay-per-result data tools for AI agents, RAG pipelines and growth teams, as Actors on the [Apify Store](https://apify.com/xsi) and through MCP. Structured data from public and official sources only: you pay only for results, errors are free, and there is no start fee.
 
-- Website: https://tools.xsi-ai.com
+- Website: https://xsi-ai.com
 - Apify: https://apify.com/xsi
 - X: https://x.com/xsi_ai
 
@@ -10,7 +12,7 @@ XSI-AI publishes pay-per-result data tools for AI agents, RAG pipelines and grow
 
 - **MCP:** connect an MCP client to `https://mcp.apify.com?tools=xsi/google-ads-transparency` with your Apify token as a Bearer header, or see the [Google Ads Transparency MCP setup](https://github.com/xsi-hq/google-ads-transparency-mcp#readme). Replace the tool name to call any other Actor below, for example `xsi/agent-readiness-audit`.
 - **REST API:** every Actor runs through the Apify API; see the [catalog and examples](https://github.com/xsi-hq/xsi-agent-tools#readme).
-- **For AI agents:** the machine-readable catalog is at [tools.xsi-ai.com/llms.txt](https://tools.xsi-ai.com/llms.txt).
+- **For AI agents:** the machine-readable catalog is at [xsi-ai.com/llms.txt](https://xsi-ai.com/llms.txt).
 
 ## Public tools
 
@@ -41,5 +43,5 @@ XSI-AI publishes pay-per-result data tools for AI agents, RAG pipelines and grow
 
 ## Contact
 
-- Website: https://tools.xsi-ai.com
+- Website: https://xsi-ai.com
 - Email: contact@xsi-ai.com
