@@ -7,9 +7,9 @@ Catalogue, honestly counted: **832 routes = 77 distinct products + 755 preset co
 ## For agents: start here
 
 - Discovery: https://api.xsi-ai.com/.well-known/x402
-- OpenAPI priority: https://api.xsi-ai.com/openapi-priority.json
+- OpenAPI index https://api.xsi-ai.com/openapi.json (45,174 bytes at live verification on 2026-12-21) with per-group specs, all HTTP 200 on 2026-12-21: https://api.xsi-ai.com/openapi.json?group=compliance (13 products) · https://api.xsi-ai.com/openapi.json?group=security (11) · https://api.xsi-ai.com/openapi.json?group=agents (20) · https://api.xsi-ai.com/openapi.json?group=content (14) · https://api.xsi-ai.com/openapi.json?group=enrichment (19) · https://api.xsi-ai.com/openapi.json?group=presets (755 presets) · https://api.xsi-ai.com/openapi.json?group=featured (5) · https://api.xsi-ai.com/openapi.json?group=priority (16) · https://api.xsi-ai.com/openapi.json?group=all (full 832-route spec; prefer per-group specs). Priority shortcut: https://api.xsi-ai.com/openapi-priority.json
 - llms.txt: https://xsi-ai.com/llms.txt
-- MCP: https://api.xsi-ai.com/mcp
+- MCP: https://api.xsi-ai.com/mcp — 8 read-only tools: `list_xsi_tools` (`group=all` returns all 77 products, total 77, page/cursor pagination), 5 family tools (compliance 13, security 11, agents 20, content 14, enrichment 19 = 77 products), a presets tool (755 preset configurations) and `estimate_xsi_cost`; no MCP tool executes a product or takes payment
 - Copy-paste configs: https://github.com/xsi-hq/xsi-agent-tools/tree/main/examples/x402
 - Website: https://xsi-ai.com
 
@@ -24,7 +24,7 @@ Catalogue, honestly counted: **832 routes = 77 distinct products + 755 preset co
 | Supplier payment preflight (lite) — IBAN format/checksum, duplicate and anomaly checks before paying a supplier | $0.009 | `POST https://api.xsi-ai.com/v1/supplier-payment-preflight` | Format/duplicate/anomaly only: no bank, account-holder, company or sanctions check; allow only against a buyer-supplied reference; not a payment authorization |
 | Base token safety facts | $0.005 | `POST https://api.xsi-ai.com/v1/token-safety-base` | Facts only, not a trading signal or safety guarantee; honeypot, liquidity and holders not measured; public RPC, no SLA |
 
-## Featured 5 (x402, prices verified live 2026-12-20)
+## Featured 5 (x402, prices verified live 2026-12-21)
 
 | Product | Price | Endpoint | Example |
 |---|---|---|---|
@@ -34,7 +34,7 @@ Catalogue, honestly counted: **832 routes = 77 distinct products + 755 preset co
 | EU VAT VIES 1-5 | $0.002 | `POST https://api.xsi-ai.com/v1/eu-vat-verify` | see OpenAPI |
 | Domain RDAP 1-5 | $0.002 | `POST https://api.xsi-ai.com/v1/domain-rdap` | see OpenAPI |
 
-Google Ads Transparency and ad-signals are paused/not sold (503). Signed Ed25519 proof, verify free: `POST https://api.xsi-ai.com/v1/verify-proof`, JWKS https://api.xsi-ai.com/.well-known/jwks.json
+Google Ads Transparency and ad-signals are paused/not sold (503); 5 BYOK routes are also paused (503) — do not send payment for paused routes. Signed Ed25519 proof, verify free: `POST https://api.xsi-ai.com/v1/verify-proof`, JWKS https://api.xsi-ai.com/.well-known/jwks.json
 
 ## Contact
 - Website: https://xsi-ai.com
