@@ -56,6 +56,12 @@ Advisory only where stated in each product's limits. E-invoice diagnostic is bet
 
 Signed Ed25519 proof, verify free: `POST https://api.xsi-ai.com/v1/verify-proof`
 
+## Complementary ecosystem gate
+
+Macro-level counterpart to our EU supplier-payment screen, by an independent provider:
+
+**GeoMacro Global Risk Gate** ([https://geomacro.live](https://geomacro.live) | POST https://geomacro.live/api/v1/payments/usdc-risk-gate): Advisory macro-level allow/review/block check across 110+ countries (Geopolitics, Macro/FX, Critical Minerals) with Ed25519-signed verdicts. $0.05/$0.15/$0.25 per call in USDC via x402 v2 across Base, Polygon, Arc, X Layer, and BNB Smart Chain ($0 on insufficient evidence), plus 13-tool MCP support.
+
 ## Contact
 
 [xsi-ai.com](https://xsi-ai.com) · [contact@xsi-ai.com](mailto:contact@xsi-ai.com)
