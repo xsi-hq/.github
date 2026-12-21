@@ -10,7 +10,7 @@ USDC on Base. No account. No API key. No subscription.
 
 > Quote first. Pay only on success. Invalid input is rejected free before payment; a valid unpaid call returns HTTP 402 with the exact amount. Re-read the live 402 before authorizing any payment.
 
-Catalogue, honestly counted: **832 routes = 77 distinct products + 755 preset configurations** (presets are not distinct products). Prices below verified live 2026-12-21; the live 402 always prevails.
+Catalogue, honestly counted: **834 routes = 79 distinct products + 755 preset configurations** (presets are not distinct products). Prices below verified live 2026-12-21; the live 402 always prevails.
 
 ## Start in 60 seconds
 
@@ -38,7 +38,8 @@ curl -i -X POST https://api.xsi-ai.com/v1/company-verify-fr-eu \
 | Invoice-to-pay dossier EU | $0.09 | `POST /v1/invoice-to-pay-dossier-eu` |
 | Supplier payment screen EU | $0.059 | `POST /v1/supplier-payment-screen-eu` |
 | Product feed validator | $0.03 | `POST /v1/product-feed-validator` |
-| E-invoice pre-check (beta) | $0.02 | `POST /v1/einvoice-diagnostic` |
+| MCP server trust dossier | $0.015 | `POST /v1/mcp-server-trust-dossier` |
+| E-invoice pre-check (beta) | $0.009 | `POST /v1/einvoice-diagnostic` |
 | Supplier payment preflight | $0.009 | `POST /v1/supplier-payment-preflight` |
 
 ## Featured
