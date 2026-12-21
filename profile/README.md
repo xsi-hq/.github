@@ -2,7 +2,7 @@
 
 **Pay-per-call data and verification APIs for AI agents, sold only via x402** (USDC on Base, no account, no API key, no subscription). Invalid input is rejected free (400) before payment, except a malformed e-invoice XML, which returns a charged rejected diagnostic; an unpaid valid POST returns HTTP 402 with exact payment requirements and is never charged. Re-read the live 402 before authorizing any payment.
 
-Catalogue, honestly counted: **830 routes = 75 distinct products + 755 preset configurations** (presets are not distinct products).
+Catalogue, honestly counted: **832 routes = 77 distinct products + 755 preset configurations** (presets are not distinct products).
 
 ## For agents: start here
 
@@ -17,16 +17,18 @@ Catalogue, honestly counted: **830 routes = 75 distinct products + 755 preset co
 
 | Product | Price | Endpoint | Limits |
 |---|---|---|---|
-| Supplier payment preflight — IBAN format/checksum and invoice consistency before paying a supplier | $0.05 | `POST https://api.xsi-ai.com/v1/supplier-payment-preflight` | Format only: no bank or account-holder verification; the decision returned is not a payment authorization |
-| Product feed validator — up to 5,000 items per call | $0.09 | `POST https://api.xsi-ai.com/v1/product-feed-validator` | "Ready" is not channel approval; landing pages are not verified; prices are never auto-changed |
-| Base token safety facts | $0.02 | `POST https://api.xsi-ai.com/v1/token-safety-base` | Facts only, not a trading signal |
-| E-invoice pre-check (beta) — UBL/CII XML, 59-rule subset | $0.02 | `POST https://api.xsi-ai.com/v1/einvoice-diagnostic` | Beta; not full EN 16931, Peppol or KoSIT validation; malformed XML returns a charged rejected diagnostic, an invalid envelope is rejected free |
+| Invoice-to-pay dossier EU — 64-rule beta diagnostic plus supplier/IBAN/company/sanctions gate before paying an EU supplier invoice | $0.09 | `POST https://api.xsi-ai.com/v1/invoice-to-pay-dossier-eu` | Advisory only: not KYB, onboarding, payment authorization or an official EN 16931/Peppol/KoSIT validator; UN sanctions unknown; allow only when the IBAN matches a buyer-supplied expected IBAN |
+| Supplier payment screen EU — company, IBAN and EU/OFAC/UK sanctions alignment | $0.059 | `POST https://api.xsi-ai.com/v1/supplier-payment-screen-eu` | Advisory only: not KYB or payment authorization; UN sanctions, IBAN holder name and UBOs unknown |
+| Product feed validator — up to 5,000 JSON items per call | $0.03 | `POST https://api.xsi-ai.com/v1/product-feed-validator` | JSON only, no feed_text/feed_url input; "ready" is not channel approval; landing pages are not verified; prices are never auto-changed |
+| E-invoice pre-check (beta) — UBL/CII XML diagnostic | $0.02 | `POST https://api.xsi-ai.com/v1/einvoice-diagnostic` | Beta; not full EN 16931, Peppol or KoSIT validation; malformed XML returns a charged rejected diagnostic, an invalid envelope is rejected free |
+| Supplier payment preflight (lite) — IBAN format/checksum, duplicate and anomaly checks before paying a supplier | $0.009 | `POST https://api.xsi-ai.com/v1/supplier-payment-preflight` | Format/duplicate/anomaly only: no bank, account-holder, company or sanctions check; allow only against a buyer-supplied reference; not a payment authorization |
+| Base token safety facts | $0.005 | `POST https://api.xsi-ai.com/v1/token-safety-base` | Facts only, not a trading signal or safety guarantee; honeypot, liquidity and holders not measured; public RPC, no SLA |
 
 ## Featured 5 (x402, prices verified live 2026-12-20)
 
 | Product | Price | Endpoint | Example |
 |---|---|---|---|
-| Company verify by name — no SIREN needed (SIRENE + GLEIF + EU FSF/OFAC; UN unknown, not checked) | $0.004 | `POST https://api.xsi-ai.com/v1/company-verify-fr-eu` | `{"name":"DANONE"}` |
+| Company verify by name — no SIREN needed (SIRENE + GLEIF + EU FSF/OFAC/UK; UN unknown, not checked) | $0.004 | `POST https://api.xsi-ai.com/v1/company-verify-fr-eu` | `{"name":"DANONE"}` |
 | Hacker News | $0.005 | `POST https://api.xsi-ai.com/v1/actors/hacker-news-for-agents` | see OpenAPI |
 | URL safety preflight 1-5 URLs | $0.004 | `POST https://api.xsi-ai.com/v1/url-safety-preflight` | see OpenAPI |
 | EU VAT VIES 1-5 | $0.002 | `POST https://api.xsi-ai.com/v1/eu-vat-verify` | see OpenAPI |
