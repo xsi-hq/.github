@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xsi-hq/xsi-agent-tools/main/assets/github/banner-dark.png">
-  <img alt="XSI-AI — x402 trust infrastructure for AI agents. Quote first, pay only on success." src="https://raw.githubusercontent.com/xsi-hq/xsi-agent-tools/main/assets/github/banner-light.png" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xsi-hq/xsi-agent-tools/main/assets/github/banner-dark.svg">
+  <img alt="XSI-AI — x402 trust infrastructure for AI agents. Quote first, pay only on success." src="https://raw.githubusercontent.com/xsi-hq/xsi-agent-tools/main/assets/github/banner-light.svg" width="100%">
 </picture>
 
 # XSI-AI
