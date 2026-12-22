@@ -10,7 +10,7 @@ USDC on Base. No account. No API key. No subscription.
 
 > Quote first. Pay only on success. Invalid input is rejected free before payment; a valid unpaid call returns HTTP 402 with the exact amount. Re-read the live 402 before authorizing any payment.
 
-Catalogue, honestly counted: **853 routes = 98 distinct products + 755 preset configurations** (presets are not distinct products). Prices below verified live 2026-12-22 (live counter https://api.xsi-ai.com/healthz and exact 402 prevail); the live 402 always prevails.
+Catalogue, honestly counted: **855 routes = 100 distinct products + 755 preset configurations** (presets are not distinct products). Prices below verified live 2026-12-22 (live counter https://api.xsi-ai.com/healthz and exact 402 prevail); the live 402 always prevails.
 
 ## Start in 60 seconds
 
