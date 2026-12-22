@@ -12,7 +12,9 @@ USDC on Base. No account. No API key. No subscription.
 
 > Quote first. Pay only on success. Invalid input is rejected free before payment; a valid unpaid call returns HTTP 402 with the exact amount. Re-read the live 402 before authorizing any payment.
 
-Catalogue, honestly counted: distinct products + 755 ready-made preset configurations (presets are not distinct products). The live counter at https://api.xsi-ai.com/healthz and the exact HTTP 402 quote always prevail over this page. Prices below verified live 2026-12-22.
+Catalogue, honestly counted: distinct products plus 755 ready-made preset configurations (presets are not distinct products) — live counter at https://api.xsi-ai.com/healthz, full catalogue at https://xsi-ai.com/catalogue. The exact HTTP 402 quote always prevails over this page. Prices below verified live 2026-12-22.
+
+Start with a decision dossier: [invoice fraud check](https://xsi-ai.com/invoice) · [supplier payment screen](https://xsi-ai.com/supplier) · [company verification](https://xsi-ai.com/company) · [MCP server trust check](https://xsi-ai.com/mcp-server) · [pricing](https://xsi-ai.com/pricing)
 
 ## Start in 60 seconds
 
