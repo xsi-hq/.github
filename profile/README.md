@@ -10,7 +10,7 @@ USDC on Base. No account. No API key. No subscription.
 
 > Quote first. Pay only on success. Invalid input is rejected free before payment; a valid unpaid call returns HTTP 402 with the exact amount. Re-read the live 402 before authorizing any payment.
 
-Catalogue, honestly counted: **834 routes = 79 distinct products + 755 preset configurations** (presets are not distinct products). Prices below verified live 2026-12-21; the live 402 always prevails.
+Catalogue, honestly counted: **853 routes = 98 distinct products + 755 preset configurations** (presets are not distinct products). Prices below verified live 2026-12-22 (live counter https://api.xsi-ai.com/healthz and exact 402 prevail); the live 402 always prevails.
 
 ## Start in 60 seconds
 
@@ -36,7 +36,7 @@ curl -i -X POST https://api.xsi-ai.com/v1/company-verify-fr-eu \
 | Product | Price | Endpoint |
 |---|---|---|
 | Invoice-to-pay dossier EU | $0.09 | `POST /v1/invoice-to-pay-dossier-eu` |
-| Supplier payment screen EU | $0.059 | `POST /v1/supplier-payment-screen-eu` |
+| Supplier payment screen EU | $0.009 | `POST /v1/supplier-payment-screen-eu` |
 | Product feed validator | $0.029 | `POST /v1/product-feed-validator` |
 | MCP server trust dossier | $0.015 | `POST /v1/mcp-server-trust-dossier` |
 | E-invoice pre-check (beta) | $0.009 | `POST /v1/einvoice-diagnostic` |
@@ -48,7 +48,7 @@ curl -i -X POST https://api.xsi-ai.com/v1/company-verify-fr-eu \
 |---|---|---|
 | Company verify by name (no SIREN needed) | $0.006 | `POST /v1/company-verify-fr-eu` |
 | Hacker News for agents | $0.006 | `POST /v1/actors/hacker-news-for-agents` |
-| URL safety preflight | $0.006 | `POST /v1/url-safety-preflight` |
+| URL safety preflight | $0.0045 | `POST /v1/url-safety-preflight` |
 | EU VAT VIES | $0.006 | `POST /v1/eu-vat-verify` |
 | Domain RDAP | $0.006 | `POST /v1/domain-rdap` |
 | Base token safety facts | $0.006 | `POST /v1/token-safety-base` |
