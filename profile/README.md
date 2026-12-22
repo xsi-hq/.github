@@ -1,3 +1,5 @@
+<p align="center"><img src="https://xsi-ai.com/xsi-logo-anime-rond-v24.gif" alt="XSI-AI" width="120" height="120"></p>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xsi-hq/xsi-agent-tools/main/assets/github/banner-dark.svg">
   <img alt="XSI-AI — x402 trust infrastructure for AI agents. Quote first, pay only on success." src="https://raw.githubusercontent.com/xsi-hq/xsi-agent-tools/main/assets/github/banner-light.svg" width="100%">
