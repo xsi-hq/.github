@@ -34,6 +34,8 @@ curl -i -X POST https://api.xsi-ai.com/v1/supplier-payment-screen-eu \
 - **OpenAPI:** https://api.xsi-ai.com/openapi.json · priority: https://api.xsi-ai.com/openapi-priority.json
 - **MCP discovery (read-only, no payment):** https://api.xsi-ai.com/mcp
 - **Examples & SDKs:** https://github.com/xsi-hq/xsi-agent-tools
+- **Payable example, invoice-to-pay-dossier-eu ($0.09, cap $0.10):** https://raw.githubusercontent.com/xsi-hq/xsi-agent-tools/main/examples/invoice-to-pay-dossier-eu.mjs
+- **Payable example, product-feed-validator ($0.029, cap $0.04):** https://raw.githubusercontent.com/xsi-hq/xsi-agent-tools/main/examples/product-feed-validator.mjs
 - **Website:** https://xsi-ai.com
 
 ## Featured decision dossiers (premium first)
