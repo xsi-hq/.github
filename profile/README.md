@@ -79,6 +79,7 @@ Apify profile: https://apify.com/xsi
 Public site: https://xsi-ai.com
 
 Public catalog of the 22 paid Apify Actors and their GitHub Actions: https://github.com/xsi-hq/paid-apify-catalog
+Public catalog page: https://xsi-hq.github.io/paid-apify-catalog/
 
 - [pdf-to-markdown-action](https://github.com/xsi-hq/pdf-to-markdown-action) runs [xsi/pdf-to-markdown](https://apify.com/xsi/pdf-to-markdown). The buyer uses their own Apify token and pays on Apify.
 - [sitemap-url-extractor-action](https://github.com/xsi-hq/sitemap-url-extractor-action) runs [xsi/sitemap-url-extractor](https://apify.com/xsi/sitemap-url-extractor). The buyer uses their own Apify token and pays on Apify.
