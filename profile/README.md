@@ -70,6 +70,37 @@ Macro-level counterpart to our EU supplier-payment screen, by an independent pro
 
 **GeoMacro Global Risk Gate** ([https://geomacro.live](https://geomacro.live) | POST https://geomacro.live/api/v1/payments/usdc-risk-gate): Advisory macro-level allow/review/block check across 110+ countries (Geopolitics, Macro/FX, Critical Minerals) with Ed25519-signed verdicts. $0.05/$0.15/$0.25 per call in USDC via x402 v2 across Base, Polygon, Arc, X Layer, and BNB Smart Chain ($0 on insufficient evidence), plus 13-tool MCP support.
 
+
+## Paid Apify Actors and GitHub Actions
+
+These Actors are paid on Apify, pay per event. A buyer without a Base USDC wallet can run them from GitHub Actions with their own Apify token.
+
+Apify profile: https://apify.com/xsi
+Public site: https://xsi-ai.com
+
+- [pdf-to-markdown-action](https://github.com/xsi-hq/pdf-to-markdown-action) runs [xsi/pdf-to-markdown](https://apify.com/xsi/pdf-to-markdown). The buyer uses their own Apify token and pays on Apify.
+- [sitemap-url-extractor-action](https://github.com/xsi-hq/sitemap-url-extractor-action) runs [xsi/sitemap-url-extractor](https://apify.com/xsi/sitemap-url-extractor). The buyer uses their own Apify token and pays on Apify.
+- [ats-jobs-api-action](https://github.com/xsi-hq/ats-jobs-api-action) runs [xsi/ats-jobs-api](https://apify.com/xsi/ats-jobs-api). The buyer uses their own Apify token and pays on Apify.
+- [tech-stack-detector-action](https://github.com/xsi-hq/tech-stack-detector-action) runs [xsi/tech-stack-detector](https://apify.com/xsi/tech-stack-detector). The buyer uses their own Apify token and pays on Apify.
+- [domain-rdap-checker-action](https://github.com/xsi-hq/domain-rdap-checker-action) runs [xsi/domain-rdap-checker](https://apify.com/xsi/domain-rdap-checker). The buyer uses their own Apify token and pays on Apify.
+- [website-brand-kit-action](https://github.com/xsi-hq/website-brand-kit-action) runs [xsi/website-brand-kit](https://apify.com/xsi/website-brand-kit). The buyer uses their own Apify token and pays on Apify.
+- [saas-pricing-page-extractor-action](https://github.com/xsi-hq/saas-pricing-page-extractor-action) runs [xsi/saas-pricing-page-extractor](https://apify.com/xsi/saas-pricing-page-extractor). The buyer uses their own Apify token and pays on Apify.
+- [official-company-registries-action](https://github.com/xsi-hq/official-company-registries-action) runs [xsi/official-company-registries](https://apify.com/xsi/official-company-registries). The buyer uses their own Apify token and pays on Apify.
+- [agent-readiness-audit-action](https://github.com/xsi-hq/agent-readiness-audit-action) runs [xsi/agent-readiness-audit](https://apify.com/xsi/agent-readiness-audit). The buyer uses their own Apify token and pays on Apify.
+- [web-bot-auth-identity-monitor-action](https://github.com/xsi-hq/web-bot-auth-identity-monitor-action) runs [xsi/web-bot-auth-identity-monitor](https://apify.com/xsi/web-bot-auth-identity-monitor). The buyer uses their own Apify token and pays on Apify.
+- [mcp-remote-conformance-interop-qa-action](https://github.com/xsi-hq/mcp-remote-conformance-interop-qa-action) runs [xsi/mcp-remote-conformance-interop-qa](https://apify.com/xsi/mcp-remote-conformance-interop-qa). The buyer uses their own Apify token and pays on Apify.
+- [erc8004-agent-registration-validator-action](https://github.com/xsi-hq/erc8004-agent-registration-validator-action) runs [xsi/erc8004-agent-registration-validator](https://apify.com/xsi/erc8004-agent-registration-validator). The buyer uses their own Apify token and pays on Apify.
+- [agents-md-validator-action](https://github.com/xsi-hq/agents-md-validator-action) runs [xsi/agents-md-validator](https://apify.com/xsi/agents-md-validator). The buyer uses their own Apify token and pays on Apify.
+- [agent-skills-discovery-action](https://github.com/xsi-hq/agent-skills-discovery-action) runs [xsi/agent-skills-discovery](https://apify.com/xsi/agent-skills-discovery). The buyer uses their own Apify token and pays on Apify.
+- [mcp-server-card-validator-action](https://github.com/xsi-hq/mcp-server-card-validator-action) runs [xsi/mcp-server-card-validator](https://apify.com/xsi/mcp-server-card-validator). The buyer uses their own Apify token and pays on Apify.
+- [oauth-protected-resource-validator-action](https://github.com/xsi-hq/oauth-protected-resource-validator-action) runs [xsi/oauth-protected-resource-validator](https://apify.com/xsi/oauth-protected-resource-validator). The buyer uses their own Apify token and pays on Apify.
+- [c2pa-ai-disclosure-validator-action](https://github.com/xsi-hq/c2pa-ai-disclosure-validator-action) runs [xsi/c2pa-ai-disclosure-validator](https://apify.com/xsi/c2pa-ai-disclosure-validator). The buyer uses their own Apify token and pays on Apify.
+- [x402-payment-requirements-verifier-action](https://github.com/xsi-hq/x402-payment-requirements-verifier-action) runs [xsi/x402-payment-requirements-verifier](https://apify.com/xsi/x402-payment-requirements-verifier). The buyer uses their own Apify token and pays on Apify.
+- [agent-tool-schema-linter-action](https://github.com/xsi-hq/agent-tool-schema-linter-action) runs [xsi/agent-tool-schema-linter](https://apify.com/xsi/agent-tool-schema-linter). The buyer uses their own Apify token and pays on Apify.
+- [mcp-tool-change-monitor-action](https://github.com/xsi-hq/mcp-tool-change-monitor-action) runs [xsi/mcp-tool-change-monitor](https://apify.com/xsi/mcp-tool-change-monitor). The buyer uses their own Apify token and pays on Apify.
+- [openapi-spec-finder-diff-action](https://github.com/xsi-hq/openapi-spec-finder-diff-action) runs [xsi/openapi-spec-finder-diff](https://apify.com/xsi/openapi-spec-finder-diff). The buyer uses their own Apify token and pays on Apify.
+- [federal-register-ecfr-for-agents-action](https://github.com/xsi-hq/federal-register-ecfr-for-agents-action) runs [xsi/federal-register-ecfr-for-agents](https://apify.com/xsi/federal-register-ecfr-for-agents). The buyer uses their own Apify token and pays on Apify.
+
 ## Contact
 
 [xsi-ai.com](https://xsi-ai.com) · [bilal@xsi-ai.com](mailto:bilal@xsi-ai.com)
