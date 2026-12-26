@@ -12,7 +12,7 @@ USDC on Base. No account. No API key. No subscription.
 
 > Quote first. Pay only on success. Invalid input is rejected free before payment; a valid unpaid call returns HTTP 402 with the exact amount. Re-read the live 402 before authorizing any payment.
 
-Catalogue, honestly counted: distinct products plus 755 ready-made preset configurations (presets are not distinct products) — live counter at https://api.xsi-ai.com/healthz, full catalogue at https://xsi-ai.com/catalogue. The exact HTTP 402 quote always prevails over this page. Featured prices below verified live 2026-12-23 against https://api.xsi-ai.com/featured.
+Catalogue, honestly counted: 1617 routes = 862 distinct products + 755 ready-made preset configurations (presets are not distinct products) — live counter at https://api.xsi-ai.com/healthz, full catalogue at https://xsi-ai.com/catalogue. The exact HTTP 402 quote always prevails over this page. Featured prices below verified live 2026-12-26 against https://api.xsi-ai.com/featured.
 
 Start with a decision dossier: [invoice fraud check](https://xsi-ai.com/invoice) · [supplier payment screen](https://xsi-ai.com/supplier) · [company verification](https://xsi-ai.com/company) · [MCP server trust check](https://xsi-ai.com/mcp-server) · [pricing](https://xsi-ai.com/pricing)
 
@@ -42,6 +42,7 @@ curl -i -X POST https://api.xsi-ai.com/v1/supplier-payment-screen-eu \
 
 | Product | Price | Endpoint | Honest limits |
 |---|---|---|---|
+| Career Site Jobs API | $0.009 | `POST /v1/actors/ats-jobs-api` | 395,000+ open jobs / 17,200+ career sites counted 2026-12-26, partial index; full search + only-new on Apify $1.50/1,000 until 2027-01-09; free 10-job sample https://jobs-index.xsi-ai.com/free-search?q=engineer&country=BE |
 | Invoice-to-pay dossier EU | $0.09 | `POST /v1/invoice-to-pay-dossier-eu` | Advisory allow/review/block; 74-rule beta, not an official EN 16931/Peppol validator; sanctions EU+OFAC+UK, UN unknown; not KYB |
 | Product feed validator | $0.029 | `POST /v1/product-feed-validator` | Up to 5000 items; ready is not channel approval; not a Google/Merchant Center validator |
 | Supplier payment screen EU | $0.009 | `POST /v1/supplier-payment-screen-eu` | Before a first supplier payment or bank-detail change; sanctions EU+OFAC+UK, UN unknown; not KYB or onboarding |
@@ -78,7 +79,7 @@ These Actors are paid on Apify, pay per event. A buyer without a Base USDC walle
 Apify profile: https://apify.com/xsi
 Public site: https://xsi-ai.com
 
-Public catalog of the 22 paid Apify Actors and their GitHub Actions: https://github.com/xsi-hq/paid-apify-catalog
+Public catalog of the paid Apify Actors and their GitHub Actions: https://github.com/xsi-hq/paid-apify-catalog
 Public catalog page: https://xsi-hq.github.io/paid-apify-catalog/
 
 - [pdf-to-markdown-action](https://github.com/xsi-hq/pdf-to-markdown-action) runs [xsi/pdf-to-markdown](https://apify.com/xsi/pdf-to-markdown). The buyer uses their own Apify token and pays on Apify.
