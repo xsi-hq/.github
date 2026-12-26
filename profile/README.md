@@ -83,7 +83,7 @@ Public catalog page: https://xsi-hq.github.io/paid-apify-catalog/
 
 - [pdf-to-markdown-action](https://github.com/xsi-hq/pdf-to-markdown-action) runs [xsi/pdf-to-markdown](https://apify.com/xsi/pdf-to-markdown). The buyer uses their own Apify token and pays on Apify.
 - [sitemap-url-extractor-action](https://github.com/xsi-hq/sitemap-url-extractor-action) runs [xsi/sitemap-url-extractor](https://apify.com/xsi/sitemap-url-extractor). The buyer uses their own Apify token and pays on Apify.
-- [ats-jobs-api-action](https://github.com/xsi-hq/ats-jobs-api-action) runs [xsi/ats-jobs-api](https://apify.com/xsi/ats-jobs-api). The buyer uses their own Apify token and pays on Apify.
+- [ats-jobs-api-action](https://github.com/xsi-hq/ats-jobs-api-action) runs [xsi/ats-jobs-api](https://apify.com/xsi/ats-jobs-api). The buyer uses their own Apify token and pays on Apify. Career-site jobs search: 395,000+ open jobs / 17,200+ career sites, 9 ATS platforms (26 Dec 2026), $1.50/1,000 jobs returned (price test until 9 Jan 2027), only-new alerts.
 - [tech-stack-detector-action](https://github.com/xsi-hq/tech-stack-detector-action) runs [xsi/tech-stack-detector](https://apify.com/xsi/tech-stack-detector). The buyer uses their own Apify token and pays on Apify.
 - [domain-rdap-checker-action](https://github.com/xsi-hq/domain-rdap-checker-action) runs [xsi/domain-rdap-checker](https://apify.com/xsi/domain-rdap-checker). The buyer uses their own Apify token and pays on Apify.
 - [website-brand-kit-action](https://github.com/xsi-hq/website-brand-kit-action) runs [xsi/website-brand-kit](https://apify.com/xsi/website-brand-kit). The buyer uses their own Apify token and pays on Apify.
