@@ -1,3 +1,4 @@
+successfully downloaded text file (SHA: 411c4574fbee855b742c4bcb296c0e7f7db76640)
 <p align="center"><img src="https://xsi-ai.com/xsi-logo-anime-rond-v24.gif" alt="XSI-AI" width="120" height="120"></p>
 
 <picture>
@@ -12,7 +13,7 @@ USDC on Base. No account. No API key. No subscription.
 
 > Quote first. Pay only on success. Invalid input is rejected free before payment; a valid unpaid call returns HTTP 402 with the exact amount. Re-read the live 402 before authorizing any payment.
 
-Catalogue, honestly counted: 1617 routes = 862 distinct products + 755 ready-made preset configurations (presets are not distinct products) — live counter at https://api.xsi-ai.com/healthz, full catalogue at https://xsi-ai.com/catalogue. The exact HTTP 402 quote always prevails over this page. Featured prices below verified live 2026-12-26 against https://api.xsi-ai.com/featured.
+Catalogue, honestly counted: 1590 routes = 860 distinct products + 730 export-QA preset routes (presets are not distinct products) — live counter at https://api.xsi-ai.com/healthz, full catalogue at https://xsi-ai.com/catalogue. The exact HTTP 402 quote always prevails over this page. Featured prices below verified live 2026-12-28 against https://api.xsi-ai.com/featured.
 
 Start with a decision dossier: [invoice fraud check](https://xsi-ai.com/invoice) · [supplier payment screen](https://xsi-ai.com/supplier) · [company verification](https://xsi-ai.com/company) · [MCP server trust check](https://xsi-ai.com/mcp-server) · [pricing](https://xsi-ai.com/pricing)
 
@@ -35,7 +36,7 @@ curl -i -X POST https://api.xsi-ai.com/v1/supplier-payment-screen-eu \
 - **MCP discovery (read-only, no payment):** https://api.xsi-ai.com/mcp
 - **Examples & SDKs:** https://github.com/xsi-hq/xsi-agent-tools
 - **Payable example, invoice-to-pay-dossier-eu ($0.09, cap $0.10):** https://raw.githubusercontent.com/xsi-hq/xsi-agent-tools/main/examples/invoice-to-pay-dossier-eu.mjs
-- **Payable example, product-feed-validator ($0.029, cap $0.04):** https://raw.githubusercontent.com/xsi-hq/xsi-agent-tools/main/examples/product-feed-validator.mjs
+- **Payable example, product-feed-validator ($0.010, cap $0.04):** https://raw.githubusercontent.com/xsi-hq/xsi-agent-tools/main/examples/product-feed-validator.mjs
 - **Website:** https://xsi-ai.com
 
 ## Featured decision dossiers (premium first)
@@ -44,7 +45,7 @@ curl -i -X POST https://api.xsi-ai.com/v1/supplier-payment-screen-eu \
 |---|---|---|---|
 | Career Site Jobs API | $0.009 | `POST /v1/actors/ats-jobs-api` | 413,109 open jobs / 18,001 active career sites counted 2026-12-27 08:44 CET, partial index; full search + only-new on Apify $1.50/1,000 until 2027-01-09; free 10-job sample https://jobs-index.xsi-ai.com/free-search?q=engineer&country=BE |
 | Invoice-to-pay dossier EU | $0.09 | `POST /v1/invoice-to-pay-dossier-eu` | Advisory allow/review/block; 74-rule beta, not an official EN 16931/Peppol validator; sanctions EU+OFAC+UK, UN unknown; not KYB |
-| Product feed validator | $0.029 | `POST /v1/product-feed-validator` | Up to 5000 items; ready is not channel approval; not a Google/Merchant Center validator |
+| Product feed validator | $0.010 | `POST /v1/product-feed-validator` | Up to 5000 items; ready is not channel approval; not a Google/Merchant Center validator |
 | Supplier payment screen EU | $0.009 | `POST /v1/supplier-payment-screen-eu` | Before a first supplier payment or bank-detail change; sanctions EU+OFAC+UK, UN unknown; not KYB or onboarding |
 | Supplier payment preflight | $0.006 | `POST /v1/supplier-payment-preflight` | 1-5 payments, IBAN/duplicates/anomalies only; no bank, company or sanctions check |
 | E-invoice pre-check (beta) | $0.009 | `POST /v1/einvoice-diagnostic` | 1-3 UBL/CII documents, 74-rule subset; not an official EN 16931/Peppol/KoSIT validator |
